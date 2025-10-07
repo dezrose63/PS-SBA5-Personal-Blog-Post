@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+    <title>Personal Blog</title>
+</head>
+<body>
+    <h1>Personal Blog</h1>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>The Developer Blog</h1>
+            <p>My road to becoming a full stack software engineer</p>
+        </div>
+
+        <!-- New Post Form -->
+        <div class="card" id="post-form-card">
+            <div class="card-header">
+                <h2 class="card-title" id="form-title">Create New Post</h2>
+            </div>
+            <form id="post-form">
+                <div class="form-group">
+                    <input 
+                        type="text" 
+                        id="post-title" 
+                        class="input" 
+                        placeholder="Post title..." 
+                        required>
+                </div>
+                <div class="form-group">
+                    <textarea 
+                        id="post-content" 
+                        class="textarea" 
+                        placeholder="Write your post content..." 
+                        required
+                    ></textarea>
+                </div>
+                <div class="flex gap-2">
+                    <button type="submit" class="button button-primary" id="submit-btn">
+                        Publish Post
+                    </button>
+                    <button type="button" class="button button-outline hidden" id="cancel-btn">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Posts List -->
+        <div class="posts-section">
+            <h2 class="posts-header" id="posts-count">Recent Posts (0)</h2>
+            <div id="posts-container">
+                <div class="empty-state" id="empty-state">
+                    <p>No posts yet. Create your first post above!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
+</body>
+</html>
